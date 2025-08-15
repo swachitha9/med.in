@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MedIN • Affordable World‑Class Care in India</title>
+  <meta name="description" content="MedIN connects patients worldwide to affordable, high‑quality healthcare in Indian hospitals. Free consultation booking, cost comparisons, and end‑to‑end travel assistance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --brand:#4f46e5; --brand-2:#14b8a6; }
+    .gradient-text{ background:linear-gradient(90deg,#4f46e5,#14b8a6); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .glass{ backdrop-filter:saturate(180%) blur(10px); background-color:rgba(255,255,255,0.6);}  
+    /* Sunrise orange gradient buttons */
+    .btn-sunrise{ background-image: linear-gradient(90deg,#fb923c,#f59e0b); color:#fff; transition: transform .05s ease, filter .2s ease; }
+    .btn-sunrise:hover{ filter: brightness(0.95); }
+    .btn-sunrise:active{ transform: translateY(1px); }
+    .btn-sunrise:focus-visible{ outline: none; box-shadow: 0 0 0 4px rgba(250, 204, 21, 0.55); }
+    /* Yellow highlight utility */
+    .highlight{ background-color:#fef08a; color:#000; padding:0 .25rem; border-radius:.375rem; }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-800 [font-family:Inter,sans-serif]">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 glass border-b border-white/60">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between">
+        <a href="#" class="flex items-center gap-2 font-extrabold text-xl">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-500 text-white">M</span>
+          <span>Med<span class="text-indigo-600">IN</span></span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+          <a href="#services" class="hover:text-indigo-600">Services</a>
+          <a href="#markets" class="hover:text-indigo-600">Who we serve</a>
+          <a href="#how" class="hover:text-indigo-600">How it works</a>
+          <a href="#faqs" class="hover:text-indigo-600">FAQs</a>
+          <a href="#contact" class="rounded-full btn-sunrise px-4 py-2 text-white ">Book free consult</a>
+        </nav>
+        <button id="menuBtn" class="md:hidden inline-flex items-center justify-center rounded-md p-2 hover:bg-white" aria-label="Open menu">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+      <div id="mobileMenu" class="md:hidden hidden pb-4">
+        <a href="#services" class="block rounded px-3 py-2 hover:bg-white">Services</a>
+        <a href="#markets" class="block rounded px-3 py-2 hover:bg-white">Who we serve</a>
+        <a href="#how" class="block rounded px-3 py-2 hover:bg-white">How it works</a>
+        <a href="#faqs" class="block rounded px-3 py-2 hover:bg-white">FAQs</a>
+        <a href="#contact" class="mt-2 block rounded btn-sunrise px-3 py-2 text-center text-white ">Book free consult</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute -top-24 -right-24 h-72 w-72 rounded-full bg-indigo-100 blur-3xl"></div>
+    <div class="absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-teal-100 blur-3xl"></div>
+
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24 grid lg:grid-cols-2 items-center gap-10">
+      <div>
+        <p class="mb-3 inline-flex items-center gap-2 rounded-full bg-yellow-300 px-3 py-1 text-xs font-semibold text-black ring-1 ring-yellow-300">
+          <span class="inline-block h-2 w-2 rounded-full bg-indigo-500"></span>
+          Low‑cost medical tourism from India
+        </p>
+        <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">
+          <span class="gradient-text">Affordable, world‑class care</span> 
+          <br class="hidden sm:block"/>
+          coordinated end‑to‑end
+        </h1>
+        <p class="mt-5 text-lg text-slate-600 max-w-xl">MedIN connects domestic and international patients with trusted Indian hospitals. We coordinate free consultations, compare surgery costs, and handle travel & stay—so you can focus on getting better.</p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="#contact" class="inline-flex items-center gap-2 rounded-full btn-sunrise px-5 py-3 text-white ">
+            Book free consultation
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </a>
+          <a href="#cost" class="inline-flex items-center gap-2 rounded-full bg-white px-5 py-3 text-slate-800 ring-1 ring-slate-200 hover:bg-slate-50">Get cost estimate</a>
+        </div>
+        <div class="mt-6 flex items-center gap-6 text-sm text-slate-500">
+          <div class="flex items-center gap-2"><span class="text-xl">🏥</span>Top hospitals</div>
+          <div class="flex items-center gap-2"><span class="text-xl">🛡️</span>Trusted partners</div>
+          <div class="flex items-center gap-2"><span class="text-xl">💬</span>Multilingual support</div>
+        </div>
+      </div>
+
+      <div class="relative">
+        <div class="rounded-3xl bg-white p-4 shadow-xl ring-1 ring-slate-100">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=1200&auto=format&fit=crop" alt="Doctors in an Indian hospital" class="h-72 w-full object-cover rounded-2xl"/>
+          <div class="mt-4 grid grid-cols-3 gap-3 text-center">
+            <div class="rounded-xl bg-slate-50 p-3">
+              <div class="text-2xl font-extrabold text-slate-800">50%+</div>
+              <div class="text-xs text-slate-500">Avg. savings vs US/UK</div>
+            </div>
+            <div class="rounded-xl bg-slate-50 p-3">
+              <div class="text-2xl font-extrabold text-slate-800">24–72h</div>
+              <div class="text-xs text-slate-500">Consultation window</div>
+            </div>
+            <div class="rounded-xl bg-slate-50 p-3">
+              <div class="text-2xl font-extrabold text-slate-800">End‑to‑end</div>
+              <div class="text-xs text-slate-500">Care coordination</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners (logos as text placeholders) -->
+  <section aria-label="Partner hospitals" class="py-10 bg-white border-y border-slate-100">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <p class="text-center text-sm font-semibold text-slate-500">Trusted network of Indian hospitals</p>
+      <div class="mt-6 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4 text-center">
+        <div class="rounded-xl bg-slate-50 p-3 font-semibold text-slate-600">Apollo</div>
+        <div class="rounded-xl bg-slate-50 p-3 font-semibold text-slate-600">Fortis</div>
+        <div class="rounded-xl bg-slate-50 p-3 font-semibold text-slate-600">Max</div>
+        <div class="rounded-xl bg-slate-50 p-3 font-semibold text-slate-600">Narayana</div>
+        <div class="rounded-xl bg-slate-50 p-3 font-semibold text-slate-600">Manipal</div>
+        <div class="rounded-xl bg-slate-50 p-3 font-semibold text-slate-600">Aster</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-extrabold">Services we offer</h2>
+        <p class="mt-2 text-slate-600">Start with a free consultation. We’ll guide you from the first call to recovery.</p>
+      </div>
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-100">
+          <div class="text-3xl">🩺</div>
+          <h3 class="mt-3 text-lg font-bold">Free consultation booking</h3>
+          <p class="mt-2 text-sm text-slate-600">Connect with top hospitals & specialists. Share reports and get initial medical opinions at no cost.</p>
+        </div>
+        <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-100">
+          <div class="text-3xl">💵</div>
+          <h3 class="mt-3 text-lg font-bold">Cost estimate comparison</h3>
+          <p class="mt-2 text-sm text-slate-600">Transparent quotes for surgeries & procedures from multiple hospitals to match your budget.</p>
+        </div>
+        <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-100">
+          <div class="text-3xl">🚐</div>
+          <h3 class="mt-3 text-lg font-bold">Airport pickup & stay</h3>
+          <p class="mt-2 text-sm text-slate-600">Safe airport transfers, local SIM, and accommodation assistance near your chosen hospital.</p>
+        </div>
+        <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-100">
+          <div class="text-3xl">🛂</div>
+          <h3 class="mt-3 text-lg font-bold">Visa assistance</h3>
+          <p class="mt-2 text-sm text-slate-600">Guidance on medical/travel visas, invitation letters, and documentation requirements.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Target market -->
+  <section id="markets" class="py-16 bg-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-extrabold">Who we serve</h2>
+        <p class="mt-2 text-slate-600">We support patients from around the world and across India.</p>
+      </div>
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-2xl border border-slate-100 bg-slate-50 p-6">
+          <div class="text-2xl">🌍</div>
+          <h3 class="mt-3 font-bold">NRIs & Foreign nationals</h3>
+          <p class="mt-2 text-sm text-slate-600">From the USA, UK, Sri Lanka, and Gulf nations seeking top treatment at Indian prices.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-100 bg-slate-50 p-6">
+          <div class="text-2xl">✈️</div>
+          <h3 class="mt-3 font-bold">Medical tourists</h3>
+          <p class="mt-2 text-sm text-slate-600">End‑to‑end travel, accommodation, and hospital coordination for a smooth care journey.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-100 bg-slate-50 p-6">
+          <div class="text-2xl">🏙️</div>
+          <h3 class="mt-3 font-bold">Patients within India</h3>
+          <p class="mt-2 text-sm text-slate-600">From Tier‑2/3 cities to metro hospitals for faster appointments and private care.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="py-16 sm:py-24">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-extrabold">How it works</h2>
+      </div>
+      <div class="mt-10 grid gap-6 sm:grid-cols-3">
+        <div class="relative rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-100">
+          <div class="absolute -top-3 -left-3 inline-flex h-8 w-8 items-center justify-center rounded-full btn-sunrise text-white text-sm font-bold">1</div>
+          <h3 class="mt-2 font-bold">Tell us your need</h3>
+          <p class="mt-2 text-sm text-slate-600">Share medical reports and preferred city/hospital. We assign a coordinator.</p>
+        </div>
+        <div class="relative rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-100">
+          <div class="absolute -top-3 -left-3 inline-flex h-8 w-8 items-center justify-center rounded-full bg-teal-600 text-white text-sm font-bold">2</div>
+          <h3 class="mt-2 font-bold">Compare options</h3>
+          <p class="mt-2 text-sm text-slate-600">Receive consultation slots and cost estimates from multiple hospitals.</p>
+        </div>
+        <div class="relative rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-100">
+          <div class="absolute -top-3 -left-3 inline-flex h-8 w-8 items-center justify-center rounded-full bg-slate-800 text-white text-sm font-bold">3</div>
+          <h3 class="mt-2 font-bold">Travel & treatment</h3>
+          <p class="mt-2 text-sm text-slate-600">We handle airport pickup, stay, interpreter, and local logistics.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cost estimate CTA -->
+  <section id="cost" class="py-14 bg-gradient-to-br from-indigo-50 to-teal-50">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl bg-white p-8 sm:p-10 ring-1 ring-slate-100">
+        <div class="grid gap-6 md:grid-cols-3 items-center">
+          <div class="md:col-span-2">
+            <h3 class="text-2xl font-extrabold">Need a quick surgery cost estimate?</h3>
+            <p class="mt-2 text-slate-600">Send us your reports and preferred hospital. We’ll reply with a transparent, comparable quote.</p>
+          </div>
+          <div class="text-right">
+            <a href="#contact" class="inline-flex items-center gap-2 rounded-full btn-sunrise px-5 py-3 text-white ">Request estimate</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQs -->
+  <section id="faqs" class="py-16">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-extrabold">Frequently asked questions</h2>
+      </div>
+      <div class="mt-8 grid gap-4">
+        <details class="group rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-100">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">Is MedIN a hospital?
+            <span class="ml-4 transition-transform group-open:rotate-180">⌄</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600">No. MedIN is a coordination platform that connects you with trusted hospitals and manages logistics before, during, and after treatment.</p>
+        </details>
+        <details class="group rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-100">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">How do you choose partner hospitals?
+            <span class="ml-4 transition-transform group-open:rotate-180">⌄</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600">We vet hospitals for clinical quality, specializations, accreditation, and patient feedback, and review them periodically.</p>
+        </details>
+        <details class="group rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-100">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">What does it cost to use MedIN?
+            <span class="ml-4 transition-transform group-open:rotate-180">⌄</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600">Consultation booking and basic coordination are free for patients. Hospital and travel costs are paid directly to providers.</p>
+        </details>
+        <details class="group rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-100">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">Do you help with visas and travel?
+            <span class="ml-4 transition-transform group-open:rotate-180">⌄</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600">Yes. We guide medical/travel visa documentation, airport pickup, local SIM, and accommodation near the hospital.</p>
+        </details>
+        <details class="group rounded-xl bg-white p-5 shadow-sm ring-1 ring-slate-100">
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">Is there language support?
+            <span class="ml-4 transition-transform group-open:rotate-180">⌄</span>
+          </summary>
+          <p class="mt-3 text-sm text-slate-600">We can arrange interpreters for many languages on request. We commonly support English, Hindi, Tamil, Telugu, Arabic, and Sinhala.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 bg-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-extrabold">Book a free consultation</h2>
+        <p class="mt-2 text-slate-600">Share your details and we’ll get back within 24–72 hours. <span class="highlight">Privacy first:<\/span> we never share your information without consent.</p>
+      </div>
+
+      <div class="mt-10 grid gap-8 lg:grid-cols-3">
+        <form class="lg:col-span-2 rounded-2xl bg-slate-50 p-6 ring-1 ring-slate-100" method="POST" action="https://formsubmit.co/CONTACT@YOURDOMAIN.TLD">
+          <!-- Replace CONTACT@YOURDOMAIN.TLD with your email to receive submissions via formsubmit.co -->
+          <input type="hidden" name="_subject" value="New Consultation Request • MedIN" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label class="block text-sm font-semibold">Full name</label>
+              <input required name="name" type="text" placeholder="John / Jahan / Janaki" class="mt-1 w-full rounded-lg border-slate-200 bg-white px-3 py-2 outline-none focus:ring-2 focus:ring-indigo-300" />
+            </div>
+            <div>
+              <label class="block text-sm font-semibold">Email</label>
+              <input required name="email" type="email" placeholder="you@example.com" class="mt-1 w-full rounded-lg border-slate-200 bg-white px-3 py-2 outline-none focus:ring-2 focus:ring-indigo-300" />
+            </div>
+            <div>
+              <label class="block text-sm font-semibold">WhatsApp (optional)</label>
+              <input name="whatsapp" type="tel" placeholder="+44 7123 456789" class="mt-1 w-full rounded-lg border-slate-200 bg-white px-3 py-2 outline-none focus:ring-2 focus:ring-indigo-300" />
+            </div>
+            <div>
+              <label class="block text-sm font-semibold">Country of residence</label>
+              <input required name="country" type="text" placeholder="USA / UK / Sri Lanka / India / Gulf" class="mt-1 w-full rounded-lg border-slate-200 bg-white px-3 py-2 outline-none focus:ring-2 focus:ring-indigo-300" />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-sm font-semibold">Treatment or concern</label>
+              <textarea required name="treatment" rows="4" placeholder="E.g., knee replacement, cardiac bypass, IVF…" class="mt-1 w-full rounded-lg border-slate-200 bg-white px-3 py-2 outline-none focus:ring-2 focus:ring-indigo-300"></textarea>
+            </div>
+            <div class="sm:col-span-2">
+              <label class="block text-sm font-semibold">Preferred city / hospital (optional)</label>
+              <input name="preference" type="text" placeholder="Chennai – Apollo; Bangalore – Manipal; Delhi – Max; etc." class="mt-1 w-full rounded-lg border-slate-200 bg-white px-3 py-2 outline-none focus:ring-2 focus:ring-indigo-300" />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="inline-flex items-center gap-2 text-sm">
+                <input type="checkbox" name="needs_travel_help" class="h-4 w-4 rounded border-slate-300" /> I’d like airport pickup & accommodation assistance
+              </label>
+            </div>
+          </div>
+
+          <button class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl btn-sunrise px-5 py-3 font-semibold text-white ">Submit request</button>
+          <p class="mt-3 text-xs text-slate-500">By submitting, you agree to be contacted by MedIN regarding your inquiry. You can opt out anytime.</p>
+        </form>
+
+        <div class="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-100">
+          <h3 class="font-bold">Contact</h3>
+          <p class="mt-2 text-sm text-slate-600">Don’t like forms? Reach us directly.</p>
+          <ul class="mt-4 space-y-3 text-sm">
+            <li class="flex items-center gap-3"><span>📧</span> <a href="mailto:contact@medin.health" class="hover:underline">contact@medin.health</a></li>
+            <li class="flex items-center gap-3"><span>📞</span> <a href="tel:+91XXXXXXXXXX" class="hover:underline">+91‑XXXXXXXXXX</a></li>
+            <li class="flex items-center gap-3"><span>💬</span> <a href="https://wa.me/91XXXXXXXXXX" class="hover:underline">WhatsApp us</a></li>
+          </ul>
+          <hr class="my-6 border-slate-100" />
+          <h4 class="font-semibold">Mission</h4>
+          <p class="mt-2 text-sm text-slate-600">To make world‑class medical care in India accessible to patients worldwide through digital coordination, transparency, and trust.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-100 py-10">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+        <a href="#" class="flex items-center gap-2 font-extrabold text-lg">
+          <span class="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-indigo-500 text-white">M</span>
+          <span>Med<span class="text-indigo-600">IN</span></span>
+        </a>
+        <nav class="text-sm text-slate-600 flex flex-wrap gap-x-6 gap-y-2">
+          <a href="#services" class="hover:text-slate-900">Services</a>
+          <a href="#markets" class="hover:text-slate-900">Who we serve</a>
+          <a href="#how" class="hover:text-slate-900">How it works</a>
+          <a href="#faqs" class="hover:text-slate-900">FAQs</a>
+          <a href="#contact" class="hover:text-slate-900">Contact</a>
+        </nav>
+      </div>
+      <p class="mt-6 text-xs text-slate-500">© <span id="year"></span> MedIN. All rights reserved. This site does not provide medical advice; always consult qualified physicians.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (menuBtn) menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    // Year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
